@@ -2,9 +2,9 @@
 
 **[中文](#中文说明) | [English](#english)**
 
-Reproducible, paper-informed implementation of simulated annealing–immune particle swarm optimization (SA-IPSO), evaluated using a **civilian 3-D terrain/airspace route-planning benchmark**. This repository focuses on the optimizer's mechanisms, not military air-defense evasion.
+Independent SA-IPSO implementation for a civilian 3-D terrain and airspace route-planning benchmark. It does not model military threats.
 
-> **Reproduction scope:** This is a *reconstruction / independent benchmark*, not the authors' original MATLAB implementation and not an exact reproduction of their published figures or numerical fitness values. The article does not disclose its complete map, fitness penalty realization, particle/archive replacement procedure, or simulated-annealing neighborhood. Those choices are explicitly specified here.
+> **Scope:** independent implementation, not the original MATLAB code or an exact numerical reproduction. The article does not disclose its complete map, fitness penalty realization, particle/archive replacement procedure, or simulated-annealing neighborhood. Those choices are explicitly specified here.
 
 ## 中文说明
 
